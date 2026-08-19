@@ -1,5 +1,5 @@
 # LQR_SBR_Gazebo
-
+# Self Balancing robot
 ## Requirements
 - Ubuntu 22.04
 - ROS2 Humble
